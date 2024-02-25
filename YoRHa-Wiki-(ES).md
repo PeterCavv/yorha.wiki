@@ -1,7 +1,7 @@
 Aquí se pueden visualizar los siguientes contenidos:
 
 * [Estatus del proyecto](#estatus-del-proyecto).
-* [Diagrama de BDD y Documentación.](#db-diagram--documentation)
+* [Diagrama de BDD y Documentación.](#diagrama-de-bdd-y-documentación)
 * Documentación API.
 
 ## Estatus del proyecto
