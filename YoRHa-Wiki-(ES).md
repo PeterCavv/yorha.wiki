@@ -6,7 +6,7 @@ Aquí se pueden visualizar los siguientes contenidos:
 
 ## Estatus del proyecto
 
-Actualmente **el proyecto se encuentra en desarrollo**, habiendo completado aproximadamente un 35% del proyecto total. 
+Actualmente _el proyecto se encuentra en desarrollo_, habiendo completado aproximadamente un 35% del proyecto total. 
 Aún hay diversas funciones por implementar, como es la seguridad y autenticación en la aplicación, como nuevas entidades y métodos.
 
 Para poder ver más en profundidad sobre el actual estado del desarrollo de la aplicación, es posible acceder a la pizarra de trabajo de Trello, donde se van creando y finalizando las tareas a medida que se van implementando.
