@@ -1,6 +1,6 @@
 Aquí se pueden visualizar los siguientes contenidos:
 
-* [Estatus del proyecto](#estatus-del-proyecto).
+* [Estatus del proyecto.](#estatus-del-proyecto)
 * [Diagrama de BDD y Documentación.](#diagrama-de-bdd-y-documentación)
 * Documentación API.
 
@@ -15,8 +15,8 @@ Ver [Pizarra de trabajo en Trello](https://trello.com/b/osxteix8/yorha).
 
 ## Diagrama de BDD y Documentación.
 
+![YoRHa DB](https://github.com/PeterCavv/yorha/assets/102232679/bc77128a-3047-4628-a873-c8aaedddd5e7)
 
-![YoRHa DB](https://github.com/PeterCavv/yorha/assets/102232679/04b1f488-725f-436e-9073-528e01d39484)
 
 
 
