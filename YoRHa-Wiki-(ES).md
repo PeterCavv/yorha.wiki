@@ -15,7 +15,8 @@ Ver [Pizarra de trabajo en Trello](https://trello.com/b/osxteix8/yorha).
 
 ## Diagrama de BDD y Documentación.
 
-![YoRHa DB](https://github.com/PeterCavv/yorha/assets/102232679/bc77128a-3047-4628-a873-c8aaedddd5e7)
+![YoRHa DB](https://github.com/user-attachments/assets/b34e35c7-70a6-4e48-99f1-63fb3ef851e4)
+
 
 
 
