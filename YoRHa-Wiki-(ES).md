@@ -17,9 +17,36 @@ Ver [Pizarra de trabajo en Trello](https://trello.com/b/osxteix8/yorha).
 
 ![YoRHa DB](https://github.com/user-attachments/assets/629c4a1a-0342-4e8f-85e4-e3f3a15d27bb)
 
-Como se observa en la imagen, en la BDD tenemos diversas tablas: Android, Report, Type, Model, Appearance, State, 
+Como se observa en la imagen, en la BDD tenemos diversas tablas: **Android, Report, Type, Model, Appearance, State, Operator, Executioner, History, Armory, User, User_Role**.
 
-* **`Android`**: Los Androides pueden ser de uno de los dos modelos existentes: `YoRHa` o `Special`. En el caso de que el androide sea YoRHa:
+A continuación, se explicarán todos paso a paso:
 
- El campo 'nombre' será rellenado automáticamente dependiendo del número de androides que existan de ese tipo, estén operativos o no.
+### Model
+
+Los modelos son aquellos que definen la clase de androide que crea, habiendo disponibles solo dos: 'YoRHa' y 'Special'. Dependiendo del modelo del androide, tendrá ciertas características u otras.
+
+### Type
+
+Son los diferentes tipos de androide. Cada uno realiza una función representada en su descripción.
+
+Hay que tener ciertas cosas a tener en cuenta:
+
+* No pueden haber dos tipos con el mismo nombre, obviando las mayúsculas y minúsculas.
+* Un tipo tiene un nombre corto, formado por la primera letra del nombre completo del tipo. La letra se representa en mayúscula, incluso si se escribió en minúscula.
+
+### State
+
+### Appearance
+
+### Operator
+
+### Executioner
+
+### Report
+
+### History
+
+### Armory
+
+### Android
 
