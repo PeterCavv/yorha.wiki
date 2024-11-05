@@ -17,5 +17,8 @@ Ver [Pizarra de trabajo en Trello](https://trello.com/b/osxteix8/yorha).
 
 ![YoRHa DB](https://github.com/user-attachments/assets/629c4a1a-0342-4e8f-85e4-e3f3a15d27bb)
 
+Como se observa en las tablas, tenemos lo siguiente:
 
+***`Android`**: Los Androides pueden ser de uno de los dos modelos existentes: `YoRHa` o `Special`. En el caso de que el androide sea YoRHa:
+* El campo 'nombre' será rellenado automáticamente dependiendo del número de androides que existan de ese tipo, estén operativos o no.
 
