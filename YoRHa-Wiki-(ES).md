@@ -76,14 +76,19 @@ Este tipo de androide se encarga de cambiar el estado de los androides, de activ
 
 Los informes son mensajes que son publicados por los propios androides y que pueden leer todos ellos.
 
-* Un informe tiene fecha de publicación. Si no se le indica, la fecha será la del día en la que se creó, por lo que se publicará una vez creado.
-* Si el informe tiene una fecha de publicación diferente a la actual, solo podrá verlo el androide que lo creó, siendo capaz de editarlo o borrarlo.
-* Una vez el informe se ha publicado, no se puede editar, pero sí eliminar. Solo podrá ser eliminado por el androide que lo creó o por el administrador.
+* Un informe tiene fecha de publicación. **Si no se le indica, la fecha será la del día en la que se creó, por lo que se publicará una vez creado**.
+* Si el informe tiene una fecha de publicación diferente a la actual, **solo podrá verlo el androide que lo creó, siendo capaz de editarlo o borrarlo.**
+* **Una vez el informe se ha publicado, no se puede editar, pero sí eliminar**. Solo podrá ser eliminado por el androide que lo creó o por el administrador.
 * En el informe, se informará también el androide que publicó el informe.
 
 ### History
 
+El historial pertenece a los androides de tipo ejecutor, y contiene información sobre los androides que ese ejecutor deshabilitó.
+
 ### Armory
 
+Datos de las armas que existen en la aplicación. No se pueden crear nuevas, y solo puedes ser equipadas por ejecutores.
+
 ### Android
+
 
