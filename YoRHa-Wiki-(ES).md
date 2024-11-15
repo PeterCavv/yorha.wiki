@@ -60,8 +60,10 @@ Los androides de tipo operador pueden realizar diversas acciones que los demás 
 
 Un androide de tipo operador:
 
-* **Contiene un listado de androides no operadores activos. Si no tiene ninguno asignado, no podrá realizar acciones**. Es por esto que una vez se crea un androide de tipo operador, el administrador debe asignarle al menos un androide que esté disponible, es decir, que aún no haya sido asignado.
+* **Contiene un listado de androides no operadores activos. Si no tiene ninguno asignado, no podrá realizar acciones**. 
 * El operador puede cambiar el equipo del androide ejecutor a sus órdenes si fuera necesario.
+
+> Cuando un operador es creado por el administrador, es necesario que también le asigne androides disponibles ya que, sin androides asignados, no podrá realizar acciones.
 
 ### Executioner
 
