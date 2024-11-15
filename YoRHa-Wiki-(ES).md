@@ -23,8 +23,6 @@ Cuando inicias sesión, sería como si un androide con sus credenciales accede a
 
 ![Captura_Inicio_Sesion](https://github.com/user-attachments/assets/a930e061-4ae8-4b2c-ac38-9e2b0fd500d2)
 
-![Captura_Armory_New](https://github.com/user-attachments/assets/9d784d9c-4844-45a2-96e8-0459295eccc8)
-
 ## Diagrama de BDD y Documentación.
 
 ![YoRHa DB](https://github.com/user-attachments/assets/629c4a1a-0342-4e8f-85e4-e3f3a15d27bb)
@@ -66,6 +64,13 @@ Un androide de tipo operador:
 > Cuando un operador es creado por el administrador, es necesario que también le asigne androides disponibles ya que, sin androides asignados, no podrá realizar acciones.
 
 ### Executioner
+
+Este tipo de androide se encarga de cambiar el estado de los androides, de activo a fuera de servicio. 
+
+* Un ejecutor, **si no está asignado a un operador, no puede realizar ninguna acción**.
+* **El operador es el que mandará a realizar la acción del ejecutor**.
+* **Los androides de tipo ejecutor pueden tener un arma asignada de las que ya existen**. 
+* El propio ejecutor puede cambiar su arma.
 
 ### Report
 
