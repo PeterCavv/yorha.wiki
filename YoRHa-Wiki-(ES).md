@@ -1,6 +1,7 @@
 Aquí se pueden visualizar los siguientes contenidos:
 
 * [Estatus del proyecto.](#estatus-del-proyecto)
+* [Contexto de la Aplicación.](#contexto-de-la-aplicación)
 * [Diagrama de BDD y Documentación.](#diagrama-de-bdd-y-documentación)
 
 ## Estatus del proyecto
@@ -11,6 +12,8 @@ Aún hay diversas funciones por implementar, como es la seguridad y autenticaci�
 Para poder ver más en profundidad sobre el actual estado del desarrollo de la aplicación, es posible acceder a la pizarra de trabajo de Trello, donde se van creando y finalizando las tareas a medida que se van implementando.
 
 Ver [Pizarra de trabajo en Trello](https://trello.com/b/osxteix8/yorha).
+
+## Contexto de la Aplicación.
 
 ## Diagrama de BDD y Documentación.
 
@@ -31,7 +34,7 @@ Son los diferentes tipos de androide. Cada uno realiza una función representada
 Hay que tener ciertas cosas a tener en cuenta:
 
 * No pueden haber dos tipos con el mismo nombre, obviando las mayúsculas y minúsculas.
-* Un tipo tiene un nombre corto, formado por la primera letra del nombre completo del tipo. La letra se representa en mayúscula, incluso si se escribió en minúscula.
+* Un tipo tiene un nombre corto, formado por la primera letra del nombre completo. La letra se representa en mayúscula, incluso si se escribió en minúscula.
 
 ### State
 
