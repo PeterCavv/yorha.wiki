@@ -15,6 +15,12 @@ Ver [Pizarra de trabajo en Trello](https://trello.com/b/osxteix8/yorha).
 
 ## Contexto de la Aplicación.
 
+La idea de la aplicación viene dada de un videojuego llamado NieR: Automata. En este, existe un grupo de androides creados para defender a la humanidad restante, que reside en La Luna, de unas máquinas alienígenas que invadieron La Tierra hace mucho tiempo.
+
+La aplicación desarrolla un sistema donde los androides se conectan para poder ver diferentes datos e incluso ejecutar órdenes, mandar mensajes y crear androides, dependiendo del rol de el usuario.
+
+Cuando inicias sesión, sería como si un androide con sus credenciales accede al sistema, donde puede ver y hacer lo que le permita su rol.
+
 ## Diagrama de BDD y Documentación.
 
 ![YoRHa DB](https://github.com/user-attachments/assets/629c4a1a-0342-4e8f-85e4-e3f3a15d27bb)
