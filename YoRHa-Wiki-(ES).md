@@ -43,14 +43,25 @@ Son los diferentes tipos de androide. Cada uno realiza una función representada
 
 Hay que tener ciertas cosas a tener en cuenta:
 
-* No pueden haber dos tipos con el mismo nombre, obviando las mayúsculas y minúsculas.
+* **No pueden haber dos tipos con el mismo nombre, obviando las mayúsculas y minúsculas.**
 * Un tipo tiene un nombre corto, formado por la primera letra del nombre completo. La letra se representa en mayúscula, incluso si se escribió en minúscula.
 
 ### State
 
+Informa si el androide está operativo o no. **Si** da el caso de que **no está operativo** (es decir, que ya no está registrado), **no se le puede asignar a ningún operador o ejecutor, además de que no podrá iniciar sesión**.
+
 ### Appearance
 
+Solo un dato que informa sobre la apariencia del androide, si es femenina, masculina o andrógina. No afecta de ninguna forma a ninguna funcionalidad de la aplicación.
+
 ### Operator
+
+Los androides de tipo operador pueden realizar diversas acciones que los demás no pueden hacer. Se podría definir como un administrador de androides, pero solo de los asignados a él.
+
+Un androide de tipo operador:
+
+* **Contiene un listado de androides no operadores activos. Si no tiene ninguno asignado, no podrá realizar acciones**. Es por esto que una vez se crea un androide de tipo operador, el administrador debe asignarle al menos un androide que esté disponible, es decir, que aún no haya sido asignado.
+* El operador puede cambiar el equipo del androide ejecutor a sus órdenes si fuera necesario.
 
 ### Executioner
 
